@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "New space in folder",
+  "overlay": { "kind": "popup", "at": "top", "offset": 40, "width": 640, "height": 0.7 },
+  "palette": [
+    { "title": "New space in folder…", "command": "mod.open", "args": { "name": "space-folder" }, "words": "new space folder path project directory open cd" }
+  ]
+}
